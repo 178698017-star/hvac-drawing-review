@@ -1,0 +1,20 @@
+{
+  "name": "hvac-drawing-review",
+  "description": "暖通/机电图纸会审记录：苏 KT2.1.1 表式 + 点位级提问样式 + 五维度审查出发点",
+  "version": "1.2.0",
+  "author": {
+    "name": "hvac-drawing-review contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "hvac",
+    "drawing-review",
+    "mep",
+    "construction",
+    "图纸会审",
+    "暖通"
+  ],
+  "skills": [
+    "./"
+  ]
+}
